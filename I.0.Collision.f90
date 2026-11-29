@@ -41,7 +41,6 @@ SELT = 0.0d0
                   IF((FLAG(9).EQ.1).AND.(SWITCH_R(L,LL).EQ.1))THEN
                     IF(CT(N).GT.0)THEN ! Number of particle in cell tag N
                         CUMU_PROB(L,LL,N) =CUMU_PROB(L,LL,N)+RECOM_COEFF(L,LL)*A*CT(N)**RECOM_TEMP_EXP(L,LL)
-                         IF(N.EQ.2000)WRITE(*,*) N, CUMU_PROB(L,LL,N)
                           IF(CUMU_PROB(L,LL,N).GT.1)THEN
                               RCM = RCM+1
                               RPAIR(RCM,1) = CA(1)

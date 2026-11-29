@@ -3,13 +3,8 @@ USE VARIABLES
 DOUBLE PRECISION :: V_Relax,COLT,A
 V_FLAG(1:2) = 0
 DO 100 I =1,2
-	IF(I.EQ.1) THEN
-		L = PP(9,CA(1)) 
-		LL= PP(9,CA(2)) 
-	ELSE
-		L = PP(9,CA(2)) 
-		LL= PP(9,CA(1)) 
-	END IF
+	L  = PP(9,CA(I))
+	LL = PP(9,CA(3-I))
 
 	IF(SP(8,L).GT.0) THEN
 		IF (SPM(14,L,LL).GT.0.) THEN

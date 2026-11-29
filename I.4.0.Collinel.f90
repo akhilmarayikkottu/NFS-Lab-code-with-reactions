@@ -15,7 +15,6 @@ E_Vibra(1) = PP(8,CA(1))+PP(8,CA(2))
 E_Total = E_Trans(1)+E_Rotat(1)+E_Vibra(1)
 
 RM(2) = 2.5-SPM(3,L,LL)
-IF(rank.eq.0 .AND. PP(8,CA(1)).GT.0.00001) WRITE(*,*)PP(8,CA(1)),PP(10,CA(1))
 DISS_MARK = 0
 EXCH_MARK = 0
 CALL VIBCOND(N)
@@ -27,7 +26,6 @@ E_Vibra(1) = 0.0d0
 E_Trans(2) = 0.0d0
 E_Rotat(2) = 0.0d0
 
-        E_Vibra(1) = 0
         DO 101 I =1,2
                 IF(V_FLAG(I).EQ.1) THEN
                         E_Vibra(1) = E_Vibra(1)+PP(8,CA(I))
