@@ -1,7 +1,7 @@
 SUBROUTINE MAX(I)
 USE VARIABLES
 INTEGER	:: I
-DOUBLE PRECISION	:: B0,B1,B2,C,VTR,VNR
+DOUBLE PRECISION	:: B0,C,VTR,VNR
 DOUBLE PRECISION	:: R1,R2,R3,R4
 
         L	= PP(9,I)
@@ -9,10 +9,8 @@ DOUBLE PRECISION	:: R1,R2,R3,R4
 	B0	= RF(rank)
 	IF (B0.GT.Ac_Max(Bod)) THEN
 			Vnor = -Vnor
-			Vtan = Vtan
 			PP(4,I) = (Vtan*CO)-(Vnor*SI)
 			PP(5,I) = ((Vtan*SI)+(Vnor*CO))
-			PP(6,I) = PP(6,I)
 	ELSE  
 		  	R1=RF(rank)
 			R2=RF(rank)

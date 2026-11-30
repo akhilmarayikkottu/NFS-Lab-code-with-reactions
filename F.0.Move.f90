@@ -40,8 +40,6 @@ SE_prev =0
 	END IF
 						PP(1,I) = XC
 						PP(2,I) = YC
-						L=PP(9,I)
-			
 			ETS=0.5*(SP(5,L)*(Vres**2))
 			
 		IF(NPR.GT.NTS(1))	QI(SE)=QI(SE)+ETS+EVS+ERS

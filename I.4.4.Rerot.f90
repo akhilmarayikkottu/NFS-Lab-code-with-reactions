@@ -18,12 +18,4 @@ DO 200 I =1,2
 	END IF
 200 CONTINUE
 
-E_Rotat(2) = 0
-
-DO 300 I =1,2
-	IF(R_FLAG(I).EQ.1)THEN
-		L = PP(9,CA(I))
-		E_Rotat(2) = E_Rotat(2)+PP(7,CA(I))
-	END IF
-300 CONTINUE
 END SUBROUTINE
